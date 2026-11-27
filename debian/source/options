@@ -7,3 +7,7 @@ tar-ignore
 # from the native source tarball, regardless of their name.
 tar-ignore = CMakeCache.txt
 tar-ignore = CMakeFiles
+
+# CMake build trees and locally built Arch packages.
+tar-ignore = build
+tar-ignore = build-*
